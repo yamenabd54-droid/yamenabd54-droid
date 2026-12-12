@@ -30,7 +30,8 @@ I build **DSGVO-ready AI Agents, RAG pipelines, and business automations** using
 
 - **AI & Agents:** `Ollama (Local DSGVO)`, `OpenAI`, `Claude`, `Gemini`, `RAG`, `Tool Calling`, `Microsoft Copilot Studio`
 - **Automation & Integration:** `n8n`, `Make`, `REST APIs`, `Webhooks`, `WhatsApp / Telegram Bots`, `Gotenberg PDF`
-- **Backend & Data:** `Python`, `FastAPI`, `TypeScript / Node.js`, `PostgreSQL`, `Git`
+- **Backend & Data:** `Python`, `FastAPI`, `TypeScript / Node.js`, `PostgreSQL`, `Docker`, `Git`
+- **Automated AI Media Pipelines:** `FFmpeg (NVENC)`, `Whisper`, `ElevenLabs`, `HTML5 Canvas 2D Animation`
 
 ---
 
