@@ -19,6 +19,11 @@ I build **DSGVO-ready AI Agents, RAG pipelines, and business automations** using
   - Telegram & Website Chat webhooks, Google Sheets knowledge base & lead logging, Google Calendar availability/booking
   - Local **Ollama** (`qwen2.5:7b`) offline DSGVO companion workflow + reproducible Python workflow generator (`gen_concierge.py`) & automated `unittest` suite
 
+- **[Enterprise Zero-Double-Booking Engine (`PostgreSQL` + `n8n` + `Gotenberg PDF`)](https://github.com/yamenabd54-droid/enterprise-booking-engine)**  
+  DSGVO-ready rental & property-management booking blueprint:
+  - Hard DB-level overlap lock via PostgreSQL `btree_gist` (`EXCLUDE USING gist`) + JSONB audit log
+  - Docker Compose (`Postgres 16` + `Gotenberg 8` + `n8n`), XSS-safe HTML-to-PDF generator & unit tests
+
 ---
 
 ### 🛠 Core Stack
