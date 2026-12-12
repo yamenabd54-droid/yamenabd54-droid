@@ -24,6 +24,10 @@ I build **DSGVO-ready AI Agents, RAG pipelines, and business automations** using
   - Hard DB-level overlap lock via PostgreSQL `btree_gist` (`EXCLUDE USING gist`) + JSONB audit log
   - Docker Compose (`Postgres 16` + `Gotenberg 8` + `n8n`), XSS-safe HTML-to-PDF generator & unit tests
 
+- **[ULTRON AI Media & Voice Studio (`Python` + `ElevenLabs` + `Whisper` + `FFmpeg NVENC`)](https://github.com/yamenabd54-droid/ai-media-pipeline-studio)**  
+  Automated 9:16 short-form video & voiceover pipeline studio (100% faceless, zero external dependencies):
+  - Multilingual **DE / EN / AR** storyboard generator, ElevenLabs Multilingual v2 TTS payload, Whisper `.SRT` export, GPU `h264_nvenc` commands & live HTML5 Canvas preview
+
 ---
 
 ### 🛠 Core Stack
