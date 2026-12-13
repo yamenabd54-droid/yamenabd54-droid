@@ -8,6 +8,12 @@ I build **DSGVO-ready AI Agents, RAG pipelines, and business automations** using
 
 ### 🚀 Featured Projects
 
+- **[🛡️ DSGVO Shield — Enterprise AI Firewall & EU AI Act Governance](https://github.com/yamenabd54-droid/dsgvo-ai-firewall)** *(Flagship)*  
+  Zero-dependency Python Firewall Proxy (`POST /v1/guard/execute`) for `n8n` & AI Agents:
+  - Auto-redacts German **IBAN, Email, Phone & Steuer-ID** and forces sensitive payloads onto **Local Ollama**
+  - Risk-based **Human-in-the-Loop** approval gate (`Assigned Reviewer` vs. `Actual Actor` + `Delegated` flag)
+  - Cryptographic **SHA-256 Audit Chain** with real-time tamper detection & 1-click **EU AI Act Compliance Report** export
+
 - **[ULTRON Enterprise Agent Studio](https://github.com/yamenabd54-droid/ultron-enterprise-agent-studio)**  
   Local DSGVO-first Enterprise AI Agent Studio (`Build → Preview → Evaluate → Monitor`) in Python + Ollama featuring:
   - Bilingual **DE/EN** policy & workflow grounding (RAG with exact section/page citations)
