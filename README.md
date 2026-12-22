@@ -1,12 +1,16 @@
 # Hi, I'm Mohamad Yamen Abdullah 👋
 
-**AI Solutions Engineer & Workflow Automation Developer** based in **Stuttgart, Germany** (German citizen · `DE C2` · `EN B2` · `AR Native`).
+**Junior AI Automation Developer** (self-taught) based in **Stuttgart, Germany** (German citizen · `DE C2` · `EN B2` · `AR Native`).
 
-I build **DSGVO-ready AI Agents, RAG pipelines, and business automations** using **n8n**, **Python**, **local Ollama**, and **Cloud LLMs** (OpenAI, Claude, Gemini) — with clean Human-in-the-Loop governance and auditability.
+Trained chef (IHK) turned AI automation developer. No university degree: I learn through courses, certifications and my own projects. I build **AI agents, RAG pipelines and automations** with **n8n**, **Python**, **local Ollama** and cloud LLMs, with a focus on DSGVO and Human-in-the-Loop.
+
+🎯 **Looking for my first full-time junior role** in AI automation or workflow engineering (Stuttgart or remote).
 
 ---
 
 ### 🚀 Featured Projects
+
+*Portfolio projects built and tested on my own machine (RTX 4070).*
 
 - **[🛡️ DSGVO Shield — Enterprise AI Firewall & EU AI Act Governance](https://github.com/yamenabd54-droid/dsgvo-ai-firewall)** *(Flagship)*  
   Zero-dependency Python Firewall Proxy (`POST /v1/guard/execute`) for `n8n` & AI Agents:
@@ -47,7 +51,7 @@ I build **DSGVO-ready AI Agents, RAG pipelines, and business automations** using
 
 ### 📫 Links & Contact
 
-- 🌐 **Portfolio:** https://lab-ultron.netlify.app/
-- 💼 **LinkedIn:** https://www.linkedin.com/in/mohamad-yamen-abdullah-393909370/
+- 🌐 **Portfolio:** https://kortex-labs.netlify.app/
+- 💼 **LinkedIn:** https://www.linkedin.com/in/mohamad-yamen-abdullah
 - 📧 **Email:** `yamenabd54@gmail.com`
-- 📍 **Location:** `70329 Stuttgart, Germany` (Open for Remote & Stuttgart-Hybrid AI roles / Freelance)
+- 📍 **Location:** `Stuttgart, Germany` (open to junior roles, Stuttgart or remote)
