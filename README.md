@@ -18,13 +18,13 @@ Trained chef (IHK) turned AI automation developer. No university degree: I learn
   - Risk-based **Human-in-the-Loop** approval gate (`Assigned Reviewer` vs. `Actual Actor` + `Delegated` flag)
   - Cryptographic **SHA-256 Audit Chain** with real-time tamper detection & 1-click **EU AI Act Compliance Report** export
 
-- **[ULTRON Enterprise Agent Studio](https://github.com/yamenabd54-droid/ultron-enterprise-agent-studio)**  
+- **[KORTEX Enterprise Agent Studio](https://github.com/yamenabd54-droid/kortex-agent-studio)**  
   Local DSGVO-first Enterprise AI Agent Studio (`Build → Preview → Evaluate → Monitor`) in Python + Ollama featuring:
   - Bilingual **DE/EN** policy & workflow grounding (RAG with exact section/page citations)
   - **Human-in-the-Loop** `Yes/No` approval gates with `Assigned Reviewer` vs. `Actual Actor` (`Delegated=True/False`) tracking
   - Persistent JSONL/JSON **Audit Log** export & isolated `6/6` automated evaluation suite
 
-- **[ULTRON AI Concierge Pro (`n8n` + Gemini + Local Ollama)](https://github.com/yamenabd54-droid/ultron-ai-concierge)**  
+- **[KORTEX AI Concierge Pro (`n8n` + Gemini + Local Ollama)](https://github.com/yamenabd54-droid/kortex-ai-concierge)**  
   Multilingual (**DE / EN / AR**) AI booking & guest concierge agent built on self-hosted **n8n**:
   - Telegram & Website Chat webhooks, Google Sheets knowledge base & lead logging, Google Calendar availability/booking
   - Local **Ollama** (`qwen2.5:7b`) offline DSGVO companion workflow + reproducible Python workflow generator (`gen_concierge.py`) & automated `unittest` suite
@@ -34,7 +34,7 @@ Trained chef (IHK) turned AI automation developer. No university degree: I learn
   - Hard DB-level overlap lock via PostgreSQL `btree_gist` (`EXCLUDE USING gist`) + JSONB audit log
   - Docker Compose (`Postgres 16` + `Gotenberg 8` + `n8n`), XSS-safe HTML-to-PDF generator & unit tests
 
-- **[ULTRON AI Media & Voice Studio (`Python` + `ElevenLabs` + `Whisper` + `FFmpeg NVENC`)](https://github.com/yamenabd54-droid/ai-media-pipeline-studio)**  
+- **[KORTEX AI Media & Voice Studio (`Python` + `ElevenLabs` + `Whisper` + `FFmpeg NVENC`)](https://github.com/yamenabd54-droid/ai-media-pipeline-studio)**  
   Automated 9:16 short-form video & voiceover pipeline studio (100% faceless, zero external dependencies):
   - Multilingual **DE / EN / AR** storyboard generator, ElevenLabs Multilingual v2 TTS payload, Whisper `.SRT` export, GPU `h264_nvenc` commands & live HTML5 Canvas preview
 
