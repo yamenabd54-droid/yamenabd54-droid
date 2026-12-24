@@ -10,32 +10,37 @@ Trained chef (IHK) turned AI automation developer. No university degree: I learn
 
 ### 🚀 Featured Projects
 
-*Portfolio projects built and tested on my own machine (RTX 4070).*
+*Portfolio projects built and tested on my own machine (RTX 4070). None of them run in production yet.*
 
-- **[🛡️ DSGVO Shield — Enterprise AI Firewall & EU AI Act Governance](https://github.com/yamenabd54-droid/dsgvo-ai-firewall)** *(Flagship)*  
-  Zero-dependency Python Firewall Proxy (`POST /v1/guard/execute`) for `n8n` & AI Agents:
+- **[🔎 Lead Enrichment: n8n + local LLM + Supabase](https://github.com/yamenabd54-droid/lead-enrichment)** *(newest)*  
+  n8n pipeline that reads a company website, lets a local LLM (Ollama) score it as a lead with a fixed rubric, and saves the result in Supabase without duplicates:
+  - Deterministic JSON output (`temperature 0`), upsert on conflict, separate error branch
+  - Documents the 5 bugs I hit and how I fixed them
+
+- **[🛡️ DSGVO Shield: PII-redacting proxy for n8n & local Ollama](https://github.com/yamenabd54-droid/dsgvo-ai-firewall)** *(largest project)*  
+  Zero-dependency Python proxy (`POST /v1/guard/execute`) for `n8n` & AI Agents:
   - Auto-redacts German **IBAN, Email, Phone & Steuer-ID** and forces sensitive payloads onto **Local Ollama**
   - Risk-based **Human-in-the-Loop** approval gate (`Assigned Reviewer` vs. `Actual Actor` + `Delegated` flag)
-  - Cryptographic **SHA-256 Audit Chain** with real-time tamper detection & 1-click **EU AI Act Compliance Report** export
+  - Cryptographic **SHA-256 Audit Chain** with real-time tamper detection & 1-click JSON audit report export
 
-- **[KORTEX Enterprise Agent Studio](https://github.com/yamenabd54-droid/kortex-agent-studio)**  
-  Local DSGVO-first Enterprise AI Agent Studio (`Build → Preview → Evaluate → Monitor`) in Python + Ollama featuring:
+- **[KORTEX Agent Studio](https://github.com/yamenabd54-droid/kortex-agent-studio)**  
+  Local DSGVO-minded AI agent studio (`Build → Preview → Evaluate → Monitor`) in Python + Ollama featuring:
   - Bilingual **DE/EN** policy & workflow grounding (RAG with exact section/page citations)
   - **Human-in-the-Loop** `Yes/No` approval gates with `Assigned Reviewer` vs. `Actual Actor` (`Delegated=True/False`) tracking
-  - Persistent JSONL/JSON **Audit Log** export & isolated `6/6` automated evaluation suite
+  - Persistent JSONL/JSON **Audit Log** export & a small automated evaluation suite
 
-- **[KORTEX AI Concierge Pro (`n8n` + Gemini + Local Ollama)](https://github.com/yamenabd54-droid/kortex-ai-concierge)**  
+- **[KORTEX AI Concierge (`n8n` + Gemini + Local Ollama)](https://github.com/yamenabd54-droid/kortex-ai-concierge)**  
   Multilingual (**DE / EN / AR**) AI booking & guest concierge agent built on self-hosted **n8n**:
   - Telegram & Website Chat webhooks, Google Sheets knowledge base & lead logging, Google Calendar availability/booking
   - Local **Ollama** (`qwen2.5:7b`) offline DSGVO companion workflow + reproducible Python workflow generator (`gen_concierge.py`) & automated `unittest` suite
 
-- **[Enterprise Zero-Double-Booking Engine (`PostgreSQL` + `n8n` + `Gotenberg PDF`)](https://github.com/yamenabd54-droid/enterprise-booking-engine)**  
-  DSGVO-ready rental & property-management booking blueprint:
+- **[Booking engine without double bookings (`PostgreSQL` + `n8n` + `Gotenberg PDF`)](https://github.com/yamenabd54-droid/enterprise-booking-engine)**  
+  Rental & hospitality booking blueprint:
   - Hard DB-level overlap lock via PostgreSQL `btree_gist` (`EXCLUDE USING gist`) + JSONB audit log
   - Docker Compose (`Postgres 16` + `Gotenberg 8` + `n8n`), XSS-safe HTML-to-PDF generator & unit tests
 
-- **[KORTEX AI Media & Voice Studio (`Python` + `ElevenLabs` + `Whisper` + `FFmpeg NVENC`)](https://github.com/yamenabd54-droid/ai-media-pipeline-studio)**  
-  Automated 9:16 short-form video & voiceover pipeline studio (100% faceless, zero external dependencies):
+- **[KORTEX Media Studio (side project: `Python` + `FFmpeg` + ElevenLabs requests)](https://github.com/yamenabd54-droid/ai-media-pipeline-studio)**  
+  Prepares scripts, subtitles and FFmpeg commands for 9:16 short videos:
   - Multilingual **DE / EN / AR** storyboard generator, ElevenLabs Multilingual v2 TTS payload, Whisper `.SRT` export, GPU `h264_nvenc` commands & live HTML5 Canvas preview
 
 ---
